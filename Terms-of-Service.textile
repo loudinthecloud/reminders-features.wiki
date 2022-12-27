@@ -1,13 +1,13 @@
 <h2>VirtHues Labs LTD Terms of Service</h2>
 <h3>1. Terms</h3>
-<p>By accessing our app, Mesilat Yesharim (מסילת ישרים), you are agreeing to be bound by these terms of service, all applicable laws and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using or accessing Mesilat Yesharim (מסילת ישרים). The materials contained in Mesilat Yesharim (מסילת ישרים) are protected by applicable copyright and trademark law.</p>
+<p>By accessing our app, Reminder Pro, you are agreeing to be bound by these terms of service, all applicable laws and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using or accessing Reminder Pro. The materials contained in Reminder Pro are protected by applicable copyright and trademark law.</p>
 <h3>2. Use License</h3>
 <ol type="a">
-   <li>Permission is granted to temporarily download one copy of Mesilat Yesharim (מסילת ישרים) per device for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:
+   <li>Permission is granted to temporarily download one copy of Reminder Pro per device for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:
    <ol type="i">
        <li>modify or copy the materials;</li>
        <li>use the materials for any commercial purpose, or for any public display (commercial or non-commercial);</li>
-       <li>attempt to decompile or reverse engineer any software contained in Mesilat Yesharim (מסילת ישרים);</li>
+       <li>attempt to decompile or reverse engineer any software contained in Reminder Pro;</li>
        <li>remove any copyright or other proprietary notations from the materials; or</li>
        <li>transfer the materials to another person or "mirror" the materials on any other server.</li>
    </ol>
@@ -16,13 +16,13 @@
 </ol>
 <h3>3. Disclaimer</h3>
 <ol type="a">
-   <li>The materials within Mesilat Yesharim (מסילת ישרים) are provided on an 'as is' basis. VirtHues Labs LTD makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.</li>
-   <li>Further, VirtHues Labs LTD does not warrant or make any representations concerning the accuracy, likely results, or reliability of the use of the materials on its website or otherwise relating to such materials or on any sites linked to Mesilat Yesharim (מסילת ישרים).</li>
+   <li>The materials within Reminder Pro are provided on an 'as is' basis. VirtHues Labs LTD makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.</li>
+   <li>Further, VirtHues Labs LTD does not warrant or make any representations concerning the accuracy, likely results, or reliability of the use of the materials on its website or otherwise relating to such materials or on any sites linked to Reminder Pro.</li>
 </ol>
 <h3>4. Limitations</h3>
-<p>In no event shall VirtHues Labs LTD or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use Mesilat Yesharim (מסילת ישרים), even if VirtHues Labs LTD or a VirtHues Labs LTD authorized representative has been notified orally or in writing of the possibility of such damage. Because some jurisdictions do not allow limitations on implied warranties, or limitations of liability for consequential or incidental damages, these limitations may not apply to you.</p>
+<p>In no event shall VirtHues Labs LTD or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use Reminder Pro, even if VirtHues Labs LTD or a VirtHues Labs LTD authorized representative has been notified orally or in writing of the possibility of such damage. Because some jurisdictions do not allow limitations on implied warranties, or limitations of liability for consequential or incidental damages, these limitations may not apply to you.</p>
 <h3>5. Accuracy of materials</h3>
-<p>The materials appearing in Mesilat Yesharim (מסילת ישרים) could include technical, typographical, or photographic errors. VirtHues Labs LTD does not warrant that any of the materials on Reminder Pro are accurate, complete or current. VirtHues Labs LTD may make changes to the materials contained in Reminder Pro at any time without notice. However VirtHues Labs LTD does not make any commitment to update the materials.</p>
+<p>The materials appearing in Reminder Pro could include technical, typographical, or photographic errors. VirtHues Labs LTD does not warrant that any of the materials on Reminder Pro are accurate, complete or current. VirtHues Labs LTD may make changes to the materials contained in Reminder Pro at any time without notice. However VirtHues Labs LTD does not make any commitment to update the materials.</p>
 <h3>6. Links</h3>
 <p>VirtHues Labs LTD has not reviewed all of the sites linked to its app and is not responsible for the contents of any such linked site. The inclusion of any link does not imply endorsement by VirtHues Labs LTD of the site. Use of any such linked website is at the user's own risk.</p>
 <h3>7. Modifications</h3>
