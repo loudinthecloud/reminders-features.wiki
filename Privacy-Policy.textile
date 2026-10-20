@@ -1,12 +1,12 @@
 <h2>Reminder Pro Privacy Policy</h2>
 <p>Reminder Pro is developed and published by Guy Zana, an individual developer ("I", "me"). This policy explains what information the app handles and why.</p>
-<p><strong>In short:</strong> your reminders never leave your device. The app has no accounts and no servers of its own. The Android app uses Google Firebase Analytics to collect anonymous usage statistics. Nothing is sold, and there are no ads.</p>
+<p><strong>In short:</strong> your reminders never leave your device. The app has no accounts and no servers of its own. The app uses Google Firebase Analytics to collect anonymous usage statistics. Nothing is sold, and there are no ads.</p>
 
 <h3>1. Information stored on your device</h3>
 <p>Your reminders, their schedules, colors and your settings are stored only in the app's private storage on your device. They are not sent to me or to anyone else. They are deleted when you uninstall the app or clear its data. If you have turned on your device's own backup (for example Android backup to your Google account), that backup may include the app's data. That backup is controlled by you and your device provider.</p>
 
-<h3>2. Usage analytics (Android only)</h3>
-<p>The Android version uses <a href="https://firebase.google.com/products/analytics">Google Firebase Analytics</a> to understand how the app is used, so it can be improved. Firebase Analytics automatically collects:</p>
+<h3>2. Usage analytics</h3>
+<p>Reminder Pro (Android and iOS) uses <a href="https://firebase.google.com/products/analytics">Google Firebase Analytics</a> to understand how the app is used, so it can be improved. Firebase Analytics automatically collects:</p>
 <ul>
    <li>a random app-instance identifier (not linked to your name, email or phone number);</li>
    <li>app usage events, such as app opens, screens viewed, session count and length, first open and app updates;</li>
@@ -14,7 +14,7 @@
    <li>approximate location (country or region), derived by Google from your IP address.</li>
 </ul>
 <p>It does <strong>not</strong> collect the content of your reminders, your contacts, your precise location, or your name or email address. The data is sent encrypted (HTTPS) and processed by Google as a service provider under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>. It is kept for a limited period set in Google Analytics, no longer than 14 months.</p>
-<p>The iOS version does not include analytics.</p>
+<p>The app does not use your device's advertising identifier and does not track you across other companies' apps or websites.</p>
 
 <h3>3. Permissions</h3>
 <p>The app asks for permission to show notifications, to schedule exact alarms ("Alarms &amp; reminders"), and to show full-screen alarms. It also restores your schedules after the device restarts. These permissions are used only on your device, to deliver your reminders and alarms on time.</p>
@@ -38,4 +38,4 @@
 <p>For questions, open an issue at <a href="https://github.com/loudinthecloud/reminders-features/issues">github.com/loudinthecloud/reminders-features/issues</a>. Please don't include personal information in public issues. For privacy requests, use the developer contact email shown on Reminder Pro's Google Play page.</p>
 
 <p>Data controller: Guy Zana</p>
-<p>This policy is effective as of October 20, 2026.</p>
+<p>This policy is effective as of October 20, 2026 (updated the same day: analytics now also covers the iOS version).</p>
